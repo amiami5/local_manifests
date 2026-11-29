@@ -5,15 +5,15 @@
   <remote name="gitlab" fetch="https://gitlab.com/" />
 
   <!-- Kernel Repo -->
-  <project name="amiami5/android_kernel_xiaomi_sm8250" path="kernel/xiaomi/sm8250" remote="github" revision="ax-16" clone-depth="1000" />
+  <project name="amiami5/android_kernel_xiaomi_sm8250" path="kernel/xiaomi/sm8250" remote="github" revision="ax-17" clone-depth="1000" />
 
   <!-- Other Repos -->
-  <project name="amiami5/android_device_xiaomi_sm8250-common" path="device/xiaomi/sm8250-common" remote="github" revision="ax-16" />
-  <project name="amiami5/proprietary_vendor_xiaomi_sm8250-common" path="vendor/xiaomi/sm8250-common" remote="github" revision="ax-16" />
-  <project name="amisuke/proprietary_vendor_xiaomi_pipa" path="vendor/xiaomi/pipa" remote="gitea" revision="ax-16" />
-  <project name="amiami5/android_device_xiaomi_pipa" path="device/xiaomi/pipa" remote="github" revision="ax-16" />
+  <project name="amiami5/android_device_xiaomi_sm8250-common" path="device/xiaomi/sm8250-common" remote="github" revision="ax-17" />
+  <project name="amiami5/proprietary_vendor_xiaomi_sm8250-common" path="vendor/xiaomi/sm8250-common" remote="github" revision="ax-17" />
+  <project name="amisuke/proprietary_vendor_xiaomi_pipa" path="vendor/xiaomi/pipa" remote="gitea" revision="ax-17" />
+  <project name="amiami5/android_device_xiaomi_pipa" path="device/xiaomi/pipa" remote="github" revision="ax-17" />
 
-  <project name="amiami5/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="ax-pipa-16" />
+  <project name="amiami5/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="ax-17" />
 
   <!-- Leica Camera -->
   <project name="Matrixx-Devices/device_xiaomi_camera" path="device/xiaomi/camera" remote="github" revision="lineage-23.2" />
