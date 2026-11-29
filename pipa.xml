@@ -13,7 +13,7 @@
   <project name="amisuke/proprietary_vendor_xiaomi_pipa" path="vendor/xiaomi/pipa" remote="gitea" revision="ax-17" />
   <project name="amiami5/android_device_xiaomi_pipa" path="device/xiaomi/pipa" remote="github" revision="ax-17" />
 
-  <project name="amiami5/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="ax-17" />
+  <project name="amiami5/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="ax-pipa-17" />
 
   <!-- Leica Camera -->
   <project name="Matrixx-Devices/device_xiaomi_camera" path="device/xiaomi/camera" remote="github" revision="lineage-23.2" />
