@@ -17,4 +17,8 @@
   <!-- Leica Camera -->
   <project path="vendor/xiaomi/miuicamera-cepheus" name="Evolution-X-Devices/vendor_xiaomi_miuicamera-cepheus" remote="github" revision="bka" clone-depth="1" />
 
+  <!-- Basic Call Recorder -->
+  <project path="vendor/bcr" name="crdroidandroid/android_vendor_bcr" remote="github" revision="16.0" clone-depth="1" />
+
+
 </manifest>
