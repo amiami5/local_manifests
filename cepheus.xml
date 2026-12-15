@@ -11,6 +11,9 @@
   <!-- Vendor -->
   <project path="vendor/xiaomi/cepheus" name="vendor_xiaomi_cepheus" remote="amiami5" revision="ax-17" />
 
+  <!-- Hardware (device.mk: PRODUCT_SOONG_NAMESPACES += hardware/xiaomi, libudfps_extension.xiaomi) -->
+  <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="lineage-24.0" />
+
   <!-- Leica Camera -->
   <project path="vendor/xiaomi/miuicamera-cepheus" name="Evolution-X-Devices/vendor_xiaomi_miuicamera-cepheus" remote="github" revision="bka" clone-depth="1" />
 
